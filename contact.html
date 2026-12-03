@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farm Table - Reservations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 id="main-title">Farm Table</h1>
+  <p class="menu-links">
+    <a href="index.html">Home</a> |
+    <a href="menu.html">Menu</a> |
+    <a href="contact.html">Reservations</a>
+  </p>
+
+  <h2>Reserve a Table</h2>
+  <form class="box">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name"><br><br>
+
+    <label for="guests">Number of guests:</label><br>
+    <input type="number" id="guests" name="guests"><br><br>
+
+    <label for="seat">Seating:</label><br>
+    <select id="seat" name="seat">
+      <option value="inside">Inside</option>
+      <option value="patio">Patio</option>
+    </select><br><br>
+
+    <label for="notes">Notes:</label><br>
+    <textarea id="notes" name="notes" rows="4" cols="25"></textarea><br><br>
+
+    <button type="button" onclick="checkBooking()">Check Booking</button>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+  <p id="result"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
